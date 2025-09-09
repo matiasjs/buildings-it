@@ -1,0 +1,1525 @@
+{
+  "version": "6.0",
+  "nxVersion": "21.5.1",
+  "pathMappings": {
+    "@edificios/authz": [
+      "libs/authz/src/index.ts"
+    ],
+    "@edificios/authz/application": [
+      "libs/authz/application/src/index.ts"
+    ],
+    "@edificios/authz/domain": [
+      "libs/authz/domain/src/index.ts"
+    ],
+    "@edificios/authz/infrastructure": [
+      "libs/authz/infrastructure/src/index.ts"
+    ],
+    "@edificios/billing": [
+      "libs/billing/src/index.ts"
+    ],
+    "@edificios/billing/application": [
+      "libs/billing/application/src/index.ts"
+    ],
+    "@edificios/billing/domain": [
+      "libs/billing/domain/src/index.ts"
+    ],
+    "@edificios/billing/infrastructure": [
+      "libs/billing/infrastructure/src/index.ts"
+    ],
+    "@edificios/comms": [
+      "libs/comms/src/index.ts"
+    ],
+    "@edificios/comms/application": [
+      "libs/comms/application/src/index.ts"
+    ],
+    "@edificios/comms/domain": [
+      "libs/comms/domain/src/index.ts"
+    ],
+    "@edificios/comms/infrastructure": [
+      "libs/comms/infrastructure/src/index.ts"
+    ],
+    "@edificios/people": [
+      "libs/people/src/index.ts"
+    ],
+    "@edificios/people/application": [
+      "libs/people/application/src/index.ts"
+    ],
+    "@edificios/people/domain": [
+      "libs/people/domain/src/index.ts"
+    ],
+    "@edificios/people/infrastructure": [
+      "libs/people/infrastructure/src/index.ts"
+    ],
+    "@edificios/property": [
+      "libs/property/src/index.ts"
+    ],
+    "@edificios/shared": [
+      "libs/shared/src/index.ts"
+    ],
+    "@edificios/shared/application": [
+      "libs/shared/application/src/index.ts"
+    ],
+    "@edificios/shared/domain": [
+      "libs/shared/domain/src/index.ts"
+    ],
+    "@edificios/shared/infrastructure": [
+      "libs/shared/infrastructure/src/index.ts"
+    ],
+    "@edificios/work-orders": [
+      "libs/work-orders/src/index.ts"
+    ],
+    "@edificios/work-orders/application": [
+      "libs/work-orders/application/src/index.ts"
+    ],
+    "@edificios/work-orders/domain": [
+      "libs/work-orders/domain/src/index.ts"
+    ],
+    "@edificios/work-orders/infrastructure": [
+      "libs/work-orders/infrastructure/src/index.ts"
+    ]
+  },
+  "nxJsonPlugins": [
+    {
+      "name": "@nx/webpack/plugin",
+      "options": {
+        "buildTargetName": "build",
+        "serveTargetName": "serve",
+        "previewTargetName": "preview",
+        "buildDepsTargetName": "build-deps",
+        "watchDepsTargetName": "watch-deps",
+        "serveStaticTargetName": "serve-static"
+      }
+    },
+    {
+      "name": "@nx/eslint/plugin",
+      "options": {
+        "targetName": "lint"
+      }
+    },
+    {
+      "name": "@nx/react/router-plugin",
+      "options": {
+        "buildTargetName": "build",
+        "devTargetName": "dev",
+        "startTargetName": "start",
+        "watchDepsTargetName": "watch-deps",
+        "buildDepsTargetName": "build-deps",
+        "typecheckTargetName": "typecheck"
+      }
+    },
+    {
+      "name": "@nx/vite/plugin",
+      "options": {
+        "buildTargetName": "build",
+        "testTargetName": "test",
+        "serveTargetName": "serve",
+        "devTargetName": "dev",
+        "previewTargetName": "preview",
+        "serveStaticTargetName": "serve-static",
+        "typecheckTargetName": "typecheck",
+        "buildDepsTargetName": "build-deps",
+        "watchDepsTargetName": "watch-deps"
+      }
+    }
+  ],
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": "docs/i18n-structure.md",
+        "hash": "17160429861788847476"
+      },
+      {
+        "file": ".vscode/launch.json",
+        "hash": "15397966137827068168"
+      },
+      {
+        "file": ".prettierignore",
+        "hash": "14688272390704683536"
+      },
+      {
+        "file": "docker-compose.dev.yml",
+        "hash": "10214610447231821505"
+      },
+      {
+        "file": ".prettierrc",
+        "hash": "2905105660092776801"
+      },
+      {
+        "file": "README.md",
+        "hash": "14445196302416601816"
+      },
+      {
+        "file": "jest.preset.js",
+        "hash": "9430166341120122740"
+      },
+      {
+        "file": ".eslintrc.json",
+        "hash": "1969830364696151599"
+      },
+      {
+        "file": "jest.config.ts",
+        "hash": "12333515226966617182"
+      },
+      {
+        "file": "nx.json",
+        "hash": "10453372485449589438"
+      },
+      {
+        "file": "package.json",
+        "hash": "12237431196571004955"
+      },
+      {
+        "file": "tailwind.config.js",
+        "hash": "5888082147030070020"
+      },
+      {
+        "file": "apps/dist/api/package-lock.json",
+        "hash": "3236688013735821505"
+      },
+      {
+        "file": "package-lock.json",
+        "hash": "15892092610888127535"
+      },
+      {
+        "file": "docker-compose.yml",
+        "hash": "4032194083902753688"
+      },
+      {
+        "file": "apps/dist/api/assets/.gitkeep",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": ".env.example",
+        "hash": "2230407382883238535"
+      },
+      {
+        "file": "tsconfig.base.json",
+        "hash": "12657291805247921670"
+      },
+      {
+        "file": "docs/routes-roles-matrix.md",
+        "hash": "1800513994060202471"
+      },
+      {
+        "file": "Dockerfile.api",
+        "hash": "9025363070535072454"
+      },
+      {
+        "file": "nginx.conf",
+        "hash": "322056637304396780"
+      },
+      {
+        "file": ".gitignore",
+        "hash": "14282717062982660421"
+      },
+      {
+        "file": "docs/audit-checklist.md",
+        "hash": "13505577099837951487"
+      },
+      {
+        "file": "apps/dist/api/main.js.map",
+        "hash": "18341230406599872785"
+      },
+      {
+        "file": "Dockerfile.web",
+        "hash": "17691207734706643160"
+      },
+      {
+        "file": "postcss.config.js",
+        "hash": "1579725330904862112"
+      },
+      {
+        "file": "docs/bounded-contexts.md",
+        "hash": "6619855180607459942"
+      },
+      {
+        "file": "apps/dist/api/package.json",
+        "hash": "4990230695239361482"
+      },
+      {
+        "file": "apps/dist/api/main.js",
+        "hash": "17639644723638761402"
+      }
+    ],
+    "projectFileMap": {
+      "authz": [
+        {
+          "file": "libs/authz/.eslintrc.json",
+          "hash": "4425593761835707319"
+        },
+        {
+          "file": "libs/authz/README.md",
+          "hash": "3691419742059435319"
+        },
+        {
+          "file": "libs/authz/jest.config.ts",
+          "hash": "6256229589686477550"
+        },
+        {
+          "file": "libs/authz/package.json",
+          "hash": "9192391573813504583",
+          "deps": [
+            "npm:tslib"
+          ]
+        },
+        {
+          "file": "libs/authz/project.json",
+          "hash": "5832558646035890818"
+        },
+        {
+          "file": "libs/authz/src/authz.module.ts",
+          "hash": "27684794400925072",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@nestjs/config",
+            "npm:@nestjs/jwt",
+            "npm:@nestjs/passport",
+            "npm:@nestjs/typeorm"
+          ]
+        },
+        {
+          "file": "libs/authz/src/decorators/roles.decorator.ts",
+          "hash": "7147661058309168220",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "libs/authz/src/dtos/auth.dtos.ts",
+          "hash": "13149449578400064780",
+          "deps": [
+            "npm:class-validator"
+          ]
+        },
+        {
+          "file": "libs/authz/src/entities/user.entity.ts",
+          "hash": "8559928182042386393"
+        },
+        {
+          "file": "libs/authz/src/entities/user.typeorm-entity.ts",
+          "hash": "2254599739957797379",
+          "deps": [
+            "npm:typeorm"
+          ]
+        },
+        {
+          "file": "libs/authz/src/entities/user.typeorm.entity.ts",
+          "hash": "10012654808407932272",
+          "deps": [
+            "npm:typeorm"
+          ]
+        },
+        {
+          "file": "libs/authz/src/guards/jwt-auth.guard.ts",
+          "hash": "490308030298999117",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@nestjs/passport"
+          ]
+        },
+        {
+          "file": "libs/authz/src/guards/roles.guard.ts",
+          "hash": "18323723760221292878",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@nestjs/core"
+          ]
+        },
+        {
+          "file": "libs/authz/src/index.ts",
+          "hash": "5993313969416144251"
+        },
+        {
+          "file": "libs/authz/src/lib/authz.spec.ts",
+          "hash": "5386148274817562888"
+        },
+        {
+          "file": "libs/authz/src/lib/authz.ts",
+          "hash": "542679382504889090"
+        },
+        {
+          "file": "libs/authz/src/repositories/user.repository.ts",
+          "hash": "17005913846047830129",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@nestjs/typeorm",
+            "npm:typeorm"
+          ]
+        },
+        {
+          "file": "libs/authz/src/repositories/user.typeorm.repository.ts",
+          "hash": "272700272560857539",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@nestjs/typeorm",
+            "npm:typeorm"
+          ]
+        },
+        {
+          "file": "libs/authz/src/strategies/jwt.strategy.ts",
+          "hash": "12289318600131749955",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@nestjs/passport",
+            "npm:passport-jwt",
+            "npm:@nestjs/config"
+          ]
+        },
+        {
+          "file": "libs/authz/src/use-cases/auth.use-cases.spec.ts",
+          "hash": "1112795325822512506",
+          "deps": [
+            "npm:@nestjs/testing",
+            "npm:@nestjs/jwt",
+            "npm:bcrypt"
+          ]
+        },
+        {
+          "file": "libs/authz/src/use-cases/auth.use-cases.ts",
+          "hash": "17336922698502259885",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@nestjs/jwt",
+            "npm:bcrypt"
+          ]
+        },
+        {
+          "file": "libs/authz/tsconfig.json",
+          "hash": "12975668481162286788"
+        },
+        {
+          "file": "libs/authz/tsconfig.lib.json",
+          "hash": "3632393694954060084"
+        },
+        {
+          "file": "libs/authz/tsconfig.spec.json",
+          "hash": "6622138706846345436"
+        }
+      ],
+      "api": [
+        {
+          "file": "apps/api/.eslintrc.json",
+          "hash": "11808533155536463924"
+        },
+        {
+          "file": "apps/api/jest.config.ts",
+          "hash": "6646926232898461603"
+        },
+        {
+          "file": "apps/api/project.json",
+          "hash": "2482607602300666078"
+        },
+        {
+          "file": "apps/api/src/app/app.controller.spec.ts",
+          "hash": "7647647754668916054",
+          "deps": [
+            "npm:@nestjs/testing"
+          ]
+        },
+        {
+          "file": "apps/api/src/app/app.controller.ts",
+          "hash": "15276891910009544695",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "apps/api/src/app/app.e2e.spec.ts",
+          "hash": "8681015645909422924",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@nestjs/testing",
+            "npm:supertest"
+          ]
+        },
+        {
+          "file": "apps/api/src/app/app.module.ts",
+          "hash": "536734798339439915",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@nestjs/config",
+            "npm:@nestjs/jwt",
+            "npm:@nestjs/typeorm",
+            "npm:class-transformer",
+            "npm:class-validator",
+            "authz",
+            "property",
+            "shared"
+          ]
+        },
+        {
+          "file": "apps/api/src/app/app.service.spec.ts",
+          "hash": "13111976464657524091",
+          "deps": [
+            "npm:@nestjs/testing"
+          ]
+        },
+        {
+          "file": "apps/api/src/app/app.service.ts",
+          "hash": "9967902337593410053",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "apps/api/src/app/controllers/auth.controller.spec.ts",
+          "hash": "17053972188063497748",
+          "deps": [
+            "npm:@nestjs/testing",
+            "authz"
+          ]
+        },
+        {
+          "file": "apps/api/src/app/health.controller.ts",
+          "hash": "12123494045086536789",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "apps/api/src/app/modules/auth/auth.controller.ts",
+          "hash": "2413839465303847396",
+          "deps": [
+            "authz",
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "apps/api/src/app/modules/auth/auth.e2e.spec.ts",
+          "hash": "5453828916219009594",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@nestjs/testing",
+            "npm:supertest"
+          ]
+        },
+        {
+          "file": "apps/api/src/app/modules/billing/billing.controller.ts",
+          "hash": "12478780808457437236",
+          "deps": [
+            "npm:@nestjs/common",
+            "authz"
+          ]
+        },
+        {
+          "file": "apps/api/src/app/modules/billing/billing.module.ts",
+          "hash": "12157653466520025941",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "apps/api/src/app/modules/comms/comms.controller.ts",
+          "hash": "17821388722785440748",
+          "deps": [
+            "npm:@nestjs/common",
+            "authz"
+          ]
+        },
+        {
+          "file": "apps/api/src/app/modules/comms/comms.module.ts",
+          "hash": "12991973159052662830",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "apps/api/src/app/modules/people/people.module.ts",
+          "hash": "3048796010776603800",
+          "deps": [
+            "people",
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "apps/api/src/app/modules/people/person.controller.ts",
+          "hash": "17441558277770038288",
+          "deps": [
+            "authz",
+            "people",
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "apps/api/src/app/modules/people/unit-occupancy.controller.ts",
+          "hash": "8393845866232882543",
+          "deps": [
+            "authz",
+            "people",
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "apps/api/src/app/modules/property/consortium.controller.ts",
+          "hash": "10653368315455828310",
+          "deps": [
+            "npm:@nestjs/common",
+            "property",
+            "authz"
+          ]
+        },
+        {
+          "file": "apps/api/src/app/modules/property/consortium.e2e.spec.ts",
+          "hash": "2062196060279281236",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@nestjs/testing",
+            "npm:supertest"
+          ]
+        },
+        {
+          "file": "apps/api/src/app/modules/property/property.controller.ts",
+          "hash": "13314505286472458984",
+          "deps": [
+            "property",
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "apps/api/src/app/modules/property/property.e2e.spec.ts",
+          "hash": "7744468773401120504",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@nestjs/testing",
+            "npm:supertest"
+          ]
+        },
+        {
+          "file": "apps/api/src/app/modules/property/property.module.ts",
+          "hash": "6413720023757184998",
+          "deps": [
+            "property",
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "apps/api/src/app/modules/property/unit.controller.ts",
+          "hash": "17249592416514924375",
+          "deps": [
+            "npm:@nestjs/common",
+            "property",
+            "authz"
+          ]
+        },
+        {
+          "file": "apps/api/src/app/modules/property/unit.e2e.spec.ts",
+          "hash": "8459429196570231580",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@nestjs/testing",
+            "npm:supertest"
+          ]
+        },
+        {
+          "file": "apps/api/src/app/modules/work-orders/work-orders.controller.ts",
+          "hash": "2620518115790315014",
+          "deps": [
+            "npm:@nestjs/common",
+            "authz"
+          ]
+        },
+        {
+          "file": "apps/api/src/app/modules/work-orders/work-orders.module.ts",
+          "hash": "4374570203232127585",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "apps/api/src/assets/.gitkeep",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "apps/api/src/main.ts",
+          "hash": "13060241430330273128",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@nestjs/core"
+          ]
+        },
+        {
+          "file": "apps/api/src/scripts/create-admin.sql",
+          "hash": "16484346734722296140"
+        },
+        {
+          "file": "apps/api/src/scripts/hash-password.js",
+          "hash": "1066921085986130476",
+          "deps": [
+            "npm:bcrypt"
+          ]
+        },
+        {
+          "file": "apps/api/src/scripts/seed-database.ts",
+          "hash": "4077482733312066281",
+          "deps": [
+            "npm:@nestjs/core",
+            "npm:typeorm",
+            "npm:bcrypt",
+            "authz",
+            "property"
+          ]
+        },
+        {
+          "file": "apps/api/src/scripts/seed-typeorm.ts",
+          "hash": "18437125860487385228",
+          "deps": [
+            "npm:bcrypt",
+            "npm:typeorm",
+            "authz",
+            "property"
+          ]
+        },
+        {
+          "file": "apps/api/src/scripts/seed.ts",
+          "hash": "5476053465506630740",
+          "deps": [
+            "property",
+            "npm:@nestjs/core"
+          ]
+        },
+        {
+          "file": "apps/api/src/scripts/test-bcrypt.js",
+          "hash": "779427108397253446",
+          "deps": [
+            "npm:bcrypt"
+          ]
+        },
+        {
+          "file": "apps/api/src/scripts/test-hash-length.js",
+          "hash": "10480909764012368489",
+          "deps": [
+            "npm:bcrypt"
+          ]
+        },
+        {
+          "file": "apps/api/src/scripts/update-password.sql",
+          "hash": "10894667459310590853"
+        },
+        {
+          "file": "apps/api/test/app.e2e-spec.ts",
+          "hash": "10138295165611873296",
+          "deps": [
+            "npm:@nestjs/testing",
+            "npm:@nestjs/common",
+            "npm:supertest"
+          ]
+        },
+        {
+          "file": "apps/api/tsconfig.app.json",
+          "hash": "822438682748065338"
+        },
+        {
+          "file": "apps/api/tsconfig.json",
+          "hash": "3490524966360018312"
+        },
+        {
+          "file": "apps/api/tsconfig.spec.json",
+          "hash": "5394994266788668641"
+        },
+        {
+          "file": "apps/api/webpack.config.js",
+          "hash": "3084475863269002866",
+          "deps": [
+            "npm:@nx/webpack"
+          ]
+        }
+      ],
+      "people": [
+        {
+          "file": "libs/people/project.json",
+          "hash": "4562496431335349201"
+        },
+        {
+          "file": "libs/people/src/dtos/person.dtos.ts",
+          "hash": "17518925708647633339",
+          "deps": [
+            "npm:class-validator"
+          ]
+        },
+        {
+          "file": "libs/people/src/dtos/unit-occupancy.dtos.ts",
+          "hash": "7519788313804530891",
+          "deps": [
+            "npm:class-validator"
+          ]
+        },
+        {
+          "file": "libs/people/src/entities/person.entity.ts",
+          "hash": "12991574323085060199"
+        },
+        {
+          "file": "libs/people/src/entities/person.typeorm-entity.ts",
+          "hash": "13241945715801723215",
+          "deps": [
+            "npm:typeorm"
+          ]
+        },
+        {
+          "file": "libs/people/src/entities/unit-occupancy.entity.ts",
+          "hash": "17944741768241207646"
+        },
+        {
+          "file": "libs/people/src/entities/unit-occupancy.typeorm-entity.ts",
+          "hash": "8704198978205974462",
+          "deps": [
+            "npm:typeorm"
+          ]
+        },
+        {
+          "file": "libs/people/src/index.ts",
+          "hash": "16690061136189703587"
+        },
+        {
+          "file": "libs/people/src/repositories/people-mock.repository.ts",
+          "hash": "17303519583022050652",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "libs/people/src/repositories/people.repository.ts",
+          "hash": "7308475132727623188",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@nestjs/typeorm",
+            "npm:typeorm"
+          ]
+        },
+        {
+          "file": "libs/people/src/use-cases/person.use-cases.ts",
+          "hash": "679499992329117705",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "libs/people/src/use-cases/unit-occupancy.use-cases.ts",
+          "hash": "15587489387155086036",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "libs/people/tsconfig.json",
+          "hash": "101229512920668324"
+        },
+        {
+          "file": "libs/people/tsconfig.lib.json",
+          "hash": "3632393694954060084"
+        }
+      ],
+      "property-infrastructure": [
+        {
+          "file": "libs/property/infrastructure/project.json",
+          "hash": "9875010428815344534"
+        },
+        {
+          "file": "libs/property/infrastructure/src/entities/building.typeorm-entity.ts",
+          "hash": "14794677005160872080",
+          "deps": [
+            "npm:typeorm"
+          ]
+        },
+        {
+          "file": "libs/property/infrastructure/src/entities/consortium.typeorm-entity.ts",
+          "hash": "8382429637238086009",
+          "deps": [
+            "npm:typeorm"
+          ]
+        },
+        {
+          "file": "libs/property/infrastructure/src/entities/unit.typeorm-entity.ts",
+          "hash": "9761261642729083861",
+          "deps": [
+            "npm:typeorm"
+          ]
+        },
+        {
+          "file": "libs/property/infrastructure/src/index.ts",
+          "hash": "3424389501299268564"
+        },
+        {
+          "file": "libs/property/infrastructure/src/repositories/property.repository.ts",
+          "hash": "11527054800272074143",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@nestjs/typeorm",
+            "npm:typeorm",
+            "property-domain"
+          ]
+        },
+        {
+          "file": "libs/property/infrastructure/tsconfig.json",
+          "hash": "6677929884130237697"
+        },
+        {
+          "file": "libs/property/infrastructure/tsconfig.lib.json",
+          "hash": "4983658738351888154"
+        }
+      ],
+      "shared": [
+        {
+          "file": "libs/shared/domain/src/entities/auditable.entity.ts",
+          "hash": "1020885624547495591",
+          "deps": [
+            "npm:typeorm"
+          ]
+        },
+        {
+          "file": "libs/shared/domain/src/enums/audit-action.enum.ts",
+          "hash": "13387655351709548431"
+        },
+        {
+          "file": "libs/shared/domain/src/index.ts",
+          "hash": "6218491326823177197"
+        },
+        {
+          "file": "libs/shared/domain/src/interfaces/audit-log.interface.ts",
+          "hash": "5080466855620709630"
+        },
+        {
+          "file": "libs/shared/domain/src/value-objects/money.vo.ts",
+          "hash": "8515667172293413225"
+        },
+        {
+          "file": "libs/shared/domain/src/value-objects/period.vo.ts",
+          "hash": "1597741481466161899"
+        },
+        {
+          "file": "libs/shared/project.json",
+          "hash": "6536967442535719072"
+        },
+        {
+          "file": "libs/shared/src/config/database.config.ts",
+          "hash": "8195723141352297702",
+          "deps": [
+            "npm:@nestjs/config",
+            "npm:@nestjs/typeorm"
+          ]
+        },
+        {
+          "file": "libs/shared/src/config/env.validation.ts",
+          "hash": "14741960962217318289",
+          "deps": [
+            "npm:class-transformer",
+            "npm:class-validator"
+          ]
+        },
+        {
+          "file": "libs/shared/src/index.ts",
+          "hash": "8581016318124864771"
+        },
+        {
+          "file": "libs/shared/tsconfig.json",
+          "hash": "4500187279542449493"
+        },
+        {
+          "file": "libs/shared/tsconfig.lib.json",
+          "hash": "3632393694954060084"
+        }
+      ],
+      "work-orders": [
+        {
+          "file": "libs/work-orders/project.json",
+          "hash": "8011734678025853170"
+        },
+        {
+          "file": "libs/work-orders/src/dtos/work-order.dtos.ts",
+          "hash": "92345969189078510",
+          "deps": [
+            "npm:class-validator"
+          ]
+        },
+        {
+          "file": "libs/work-orders/src/entities/work-order.entity.ts",
+          "hash": "10392376806186805972"
+        },
+        {
+          "file": "libs/work-orders/src/index.ts",
+          "hash": "17293786296381460110"
+        },
+        {
+          "file": "libs/work-orders/src/repositories/work-orders-mock.repository.ts",
+          "hash": "9843211192458336956",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "libs/work-orders/src/use-cases/work-order.use-cases.ts",
+          "hash": "895609256133572575",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "libs/work-orders/tsconfig.json",
+          "hash": "101229512920668324"
+        },
+        {
+          "file": "libs/work-orders/tsconfig.lib.json",
+          "hash": "3632393694954060084"
+        }
+      ],
+      "property-application": [
+        {
+          "file": "libs/property/application/project.json",
+          "hash": "439426117303729082"
+        },
+        {
+          "file": "libs/property/application/src/dtos/building-response.dto.ts",
+          "hash": "2289196984851543865"
+        },
+        {
+          "file": "libs/property/application/src/dtos/create-building.dto.ts",
+          "hash": "5132282975679446852",
+          "deps": [
+            "npm:class-validator"
+          ]
+        },
+        {
+          "file": "libs/property/application/src/index.ts",
+          "hash": "14918601612282040739"
+        },
+        {
+          "file": "libs/property/application/src/use-cases/create-building.use-case.ts",
+          "hash": "2121382908683138760",
+          "deps": [
+            "property-domain",
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "libs/property/application/src/use-cases/list-buildings.use-case.ts",
+          "hash": "16697230909049706283",
+          "deps": [
+            "property-domain",
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "libs/property/application/tsconfig.json",
+          "hash": "6677929884130237697"
+        },
+        {
+          "file": "libs/property/application/tsconfig.lib.json",
+          "hash": "14712253302965143517"
+        }
+      ],
+      "property": [
+        {
+          "file": "libs/property/project.json",
+          "hash": "5866591319431136596"
+        },
+        {
+          "file": "libs/property/src/dtos/building-response.dto.ts",
+          "hash": "2289196984851543865"
+        },
+        {
+          "file": "libs/property/src/dtos/consortium.dtos.ts",
+          "hash": "7976202984403523475",
+          "deps": [
+            "npm:class-validator"
+          ]
+        },
+        {
+          "file": "libs/property/src/dtos/create-building.dto.ts",
+          "hash": "5132282975679446852",
+          "deps": [
+            "npm:class-validator"
+          ]
+        },
+        {
+          "file": "libs/property/src/dtos/unit.dtos.ts",
+          "hash": "13499293464412251249",
+          "deps": [
+            "npm:class-validator"
+          ]
+        },
+        {
+          "file": "libs/property/src/entities/building.entity.ts",
+          "hash": "18113748920662178344"
+        },
+        {
+          "file": "libs/property/src/entities/building.typeorm-entity.ts",
+          "hash": "14794677005160872080",
+          "deps": [
+            "npm:typeorm"
+          ]
+        },
+        {
+          "file": "libs/property/src/entities/building.typeorm.entity.ts",
+          "hash": "1007675766383454540",
+          "deps": [
+            "npm:typeorm"
+          ]
+        },
+        {
+          "file": "libs/property/src/entities/consortium.entity.ts",
+          "hash": "3780990320178803325"
+        },
+        {
+          "file": "libs/property/src/entities/consortium.typeorm-entity.ts",
+          "hash": "7200476963757431333",
+          "deps": [
+            "npm:typeorm"
+          ]
+        },
+        {
+          "file": "libs/property/src/entities/consortium.typeorm.entity.ts",
+          "hash": "1813648022220458074",
+          "deps": [
+            "npm:typeorm"
+          ]
+        },
+        {
+          "file": "libs/property/src/entities/unit.entity.ts",
+          "hash": "4235296951126827485"
+        },
+        {
+          "file": "libs/property/src/entities/unit.typeorm-entity.ts",
+          "hash": "9160161022436830213",
+          "deps": [
+            "npm:typeorm"
+          ]
+        },
+        {
+          "file": "libs/property/src/entities/unit.typeorm.entity.ts",
+          "hash": "18049189457294906031",
+          "deps": [
+            "npm:typeorm"
+          ]
+        },
+        {
+          "file": "libs/property/src/index.ts",
+          "hash": "16760798883241793601"
+        },
+        {
+          "file": "libs/property/src/repositories/property-mock.repository.ts",
+          "hash": "9057499585520823621",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "libs/property/src/repositories/property.repository.ts",
+          "hash": "11325371796655325793",
+          "deps": [
+            "npm:@nestjs/common",
+            "npm:@nestjs/typeorm",
+            "npm:typeorm"
+          ]
+        },
+        {
+          "file": "libs/property/src/use-cases/consortium.use-cases.ts",
+          "hash": "7462714234814182117",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "libs/property/src/use-cases/create-building.use-case.ts",
+          "hash": "6057307599127012629",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "libs/property/src/use-cases/list-buildings.use-case.ts",
+          "hash": "17451319421491565419",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "libs/property/src/use-cases/unit.use-cases.ts",
+          "hash": "15794781448535476840",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "libs/property/tsconfig.json",
+          "hash": "15856989918287211863"
+        },
+        {
+          "file": "libs/property/tsconfig.lib.json",
+          "hash": "7153791543077003008"
+        }
+      ],
+      "web": [
+        {
+          "file": "apps/web/.eslintrc.json",
+          "hash": "4545653524409855784"
+        },
+        {
+          "file": "apps/web/index.html",
+          "hash": "10230306946906184829"
+        },
+        {
+          "file": "apps/web/jest.config.ts",
+          "hash": "11019119444277788"
+        },
+        {
+          "file": "apps/web/project.json",
+          "hash": "4246092319415829779"
+        },
+        {
+          "file": "apps/web/public/favicon.ico",
+          "hash": "9303420814833116677"
+        },
+        {
+          "file": "apps/web/src/app/app.module.css",
+          "hash": "8887387885984320532"
+        },
+        {
+          "file": "apps/web/src/app/app.spec.tsx",
+          "hash": "18099215379187327647",
+          "deps": [
+            "npm:@testing-library/react",
+            "npm:react-router-dom"
+          ]
+        },
+        {
+          "file": "apps/web/src/app/app.tsx",
+          "hash": "1937011204898325396",
+          "deps": [
+            "npm:react-router-dom"
+          ]
+        },
+        {
+          "file": "apps/web/src/app/components/ProtectedRoute.tsx",
+          "hash": "13803593162121792874",
+          "deps": [
+            "npm:react",
+            "npm:react-router-dom"
+          ]
+        },
+        {
+          "file": "apps/web/src/app/contexts/AuthContext.spec.tsx",
+          "hash": "14700645007510345110",
+          "deps": [
+            "npm:react",
+            "npm:@testing-library/react"
+          ]
+        },
+        {
+          "file": "apps/web/src/app/contexts/AuthContext.tsx",
+          "hash": "5425020142239304012",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "apps/web/src/app/nx-welcome.tsx",
+          "hash": "2348102959109701629"
+        },
+        {
+          "file": "apps/web/src/app/pages/auth/LoginPage.spec.tsx",
+          "hash": "6423818820265179924",
+          "deps": [
+            "npm:react",
+            "npm:@testing-library/react",
+            "npm:react-router-dom"
+          ]
+        },
+        {
+          "file": "apps/web/src/app/pages/auth/LoginPage.tsx",
+          "hash": "18179135251019767996",
+          "deps": [
+            "npm:react",
+            "npm:react-router-dom"
+          ]
+        },
+        {
+          "file": "apps/web/src/app/pages/auth/UsersPage.tsx",
+          "hash": "2429520020262714389",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "apps/web/src/app/pages/billing/ExpensasPage.tsx",
+          "hash": "6804122827090711902",
+          "deps": [
+            "npm:react",
+            "npm:react-router-dom"
+          ]
+        },
+        {
+          "file": "apps/web/src/app/pages/dashboard/DashboardPage.tsx",
+          "hash": "7949017295878917620",
+          "deps": [
+            "npm:react",
+            "npm:react-router-dom"
+          ]
+        },
+        {
+          "file": "apps/web/src/app/pages/people/InquilinosPage.tsx",
+          "hash": "7648534671647279888",
+          "deps": [
+            "npm:react",
+            "npm:react-router-dom"
+          ]
+        },
+        {
+          "file": "apps/web/src/app/pages/people/PropietariosPage.tsx",
+          "hash": "12745169323907097639",
+          "deps": [
+            "npm:react",
+            "npm:react-router-dom"
+          ]
+        },
+        {
+          "file": "apps/web/src/app/pages/property/BuildingsPage.tsx",
+          "hash": "12687484768311302169",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "apps/web/src/app/pages/property/ConsortiumsPage.tsx",
+          "hash": "11061905119393546196",
+          "deps": [
+            "npm:react"
+          ]
+        },
+        {
+          "file": "apps/web/src/app/pages/work-orders/OrdenesTrabajoPage.tsx",
+          "hash": "15149134786148905555",
+          "deps": [
+            "npm:react",
+            "npm:react-router-dom"
+          ]
+        },
+        {
+          "file": "apps/web/src/app/services/api.service.spec.ts",
+          "hash": "10211839558611451840"
+        },
+        {
+          "file": "apps/web/src/app/services/api.service.ts",
+          "hash": "18223635342298213678"
+        },
+        {
+          "file": "apps/web/src/assets/.gitkeep",
+          "hash": "3244421341483603138"
+        },
+        {
+          "file": "apps/web/src/main.tsx",
+          "hash": "6013565506688027592",
+          "deps": [
+            "npm:react",
+            "npm:react-dom"
+          ]
+        },
+        {
+          "file": "apps/web/src/styles.css",
+          "hash": "7187239534648613720"
+        },
+        {
+          "file": "apps/web/src/test-setup.ts",
+          "hash": "12530139729326185643"
+        },
+        {
+          "file": "apps/web/tsconfig.app.json",
+          "hash": "6666002661749922104"
+        },
+        {
+          "file": "apps/web/tsconfig.json",
+          "hash": "824604371006306276"
+        },
+        {
+          "file": "apps/web/tsconfig.spec.json",
+          "hash": "11537943481495421274"
+        },
+        {
+          "file": "apps/web/vite.config.ts",
+          "hash": "10510430710569902799",
+          "deps": [
+            "npm:@nx/vite",
+            "npm:@vitejs/plugin-react",
+            "npm:vite"
+          ]
+        }
+      ],
+      "property-domain": [
+        {
+          "file": "libs/property/domain/project.json",
+          "hash": "3346907252519661473"
+        },
+        {
+          "file": "libs/property/domain/src/entities/building.entity.ts",
+          "hash": "18113748920662178344"
+        },
+        {
+          "file": "libs/property/domain/src/entities/consortium.entity.ts",
+          "hash": "9927040486513054040"
+        },
+        {
+          "file": "libs/property/domain/src/entities/unit.entity.ts",
+          "hash": "13784640300715554875"
+        },
+        {
+          "file": "libs/property/domain/src/index.ts",
+          "hash": "4249783935337626274"
+        },
+        {
+          "file": "libs/property/domain/src/repositories/property.repository.ts",
+          "hash": "629327376212094517"
+        },
+        {
+          "file": "libs/property/domain/tsconfig.json",
+          "hash": "6677929884130237697"
+        },
+        {
+          "file": "libs/property/domain/tsconfig.lib.json",
+          "hash": "3453021276299288700"
+        }
+      ],
+      "api-e2e": [
+        {
+          "file": "apps/api-e2e/.eslintrc.json",
+          "hash": "11808533155536463924"
+        },
+        {
+          "file": "apps/api-e2e/jest.config.ts",
+          "hash": "10367738628900882749"
+        },
+        {
+          "file": "apps/api-e2e/project.json",
+          "hash": "16343812178902023029"
+        },
+        {
+          "file": "apps/api-e2e/src/api/api.spec.ts",
+          "hash": "110394728024017389",
+          "deps": [
+            "npm:axios"
+          ]
+        },
+        {
+          "file": "apps/api-e2e/src/support/global-setup.ts",
+          "hash": "10817858795115919263",
+          "deps": [
+            "npm:@nx/node"
+          ]
+        },
+        {
+          "file": "apps/api-e2e/src/support/global-teardown.ts",
+          "hash": "14210317125869451873",
+          "deps": [
+            "npm:@nx/node"
+          ]
+        },
+        {
+          "file": "apps/api-e2e/src/support/test-setup.ts",
+          "hash": "15521797170623961900",
+          "deps": [
+            "npm:axios"
+          ]
+        },
+        {
+          "file": "apps/api-e2e/tsconfig.json",
+          "hash": "2346920493880922870"
+        },
+        {
+          "file": "apps/api-e2e/tsconfig.spec.json",
+          "hash": "14226830188665428950"
+        }
+      ],
+      "billing": [
+        {
+          "file": "libs/billing/project.json",
+          "hash": "1863810021393848774"
+        },
+        {
+          "file": "libs/billing/src/dtos/billing.dtos.ts",
+          "hash": "11613390896029680569",
+          "deps": [
+            "npm:class-validator"
+          ]
+        },
+        {
+          "file": "libs/billing/src/entities/coupon.entity.ts",
+          "hash": "14509874886621974124"
+        },
+        {
+          "file": "libs/billing/src/entities/monthly-fee.entity.ts",
+          "hash": "7160544367477187182"
+        },
+        {
+          "file": "libs/billing/src/entities/reserve-fund-entry.entity.ts",
+          "hash": "11707639919163702819"
+        },
+        {
+          "file": "libs/billing/src/index.ts",
+          "hash": "1147541073012891719"
+        },
+        {
+          "file": "libs/billing/src/repositories/billing-mock.repository.ts",
+          "hash": "1239793769800239849",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "libs/billing/src/use-cases/billing.use-cases.ts",
+          "hash": "10309373773057372765",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "libs/billing/tsconfig.json",
+          "hash": "101229512920668324"
+        },
+        {
+          "file": "libs/billing/tsconfig.lib.json",
+          "hash": "3632393694954060084"
+        }
+      ],
+      "comms": [
+        {
+          "file": "libs/comms/project.json",
+          "hash": "17958787682042691313"
+        },
+        {
+          "file": "libs/comms/src/dtos/notification.dtos.ts",
+          "hash": "4304557076897679828",
+          "deps": [
+            "npm:class-validator"
+          ]
+        },
+        {
+          "file": "libs/comms/src/entities/notification.entity.ts",
+          "hash": "4444258257017787014"
+        },
+        {
+          "file": "libs/comms/src/index.ts",
+          "hash": "10532383337106484576"
+        },
+        {
+          "file": "libs/comms/src/repositories/comms-mock.repository.ts",
+          "hash": "498119629353993518",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "libs/comms/src/use-cases/notification.use-cases.ts",
+          "hash": "4052852130452560080",
+          "deps": [
+            "npm:@nestjs/common"
+          ]
+        },
+        {
+          "file": "libs/comms/tsconfig.json",
+          "hash": "101229512920668324"
+        },
+        {
+          "file": "libs/comms/tsconfig.lib.json",
+          "hash": "3632393694954060084"
+        }
+      ]
+    }
+  }
+}

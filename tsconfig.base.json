@@ -1,0 +1,62 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "rootDir": ".",
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "es2015",
+    "module": "esnext",
+    "lib": ["es2020", "dom"],
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@edificios/authz": ["libs/authz/src/index.ts"],
+      "@edificios/authz/application": ["libs/authz/application/src/index.ts"],
+      "@edificios/authz/domain": ["libs/authz/domain/src/index.ts"],
+      "@edificios/authz/infrastructure": [
+        "libs/authz/infrastructure/src/index.ts"
+      ],
+      "@edificios/billing": ["libs/billing/src/index.ts"],
+      "@edificios/billing/application": [
+        "libs/billing/application/src/index.ts"
+      ],
+      "@edificios/billing/domain": ["libs/billing/domain/src/index.ts"],
+      "@edificios/billing/infrastructure": [
+        "libs/billing/infrastructure/src/index.ts"
+      ],
+      "@edificios/comms": ["libs/comms/src/index.ts"],
+      "@edificios/comms/application": ["libs/comms/application/src/index.ts"],
+      "@edificios/comms/domain": ["libs/comms/domain/src/index.ts"],
+      "@edificios/comms/infrastructure": [
+        "libs/comms/infrastructure/src/index.ts"
+      ],
+      "@edificios/people": ["libs/people/src/index.ts"],
+      "@edificios/people/application": ["libs/people/application/src/index.ts"],
+      "@edificios/people/domain": ["libs/people/domain/src/index.ts"],
+      "@edificios/people/infrastructure": [
+        "libs/people/infrastructure/src/index.ts"
+      ],
+      "@edificios/property": ["libs/property/src/index.ts"],
+      "@edificios/shared": ["libs/shared/src/index.ts"],
+      "@edificios/shared/application": ["libs/shared/application/src/index.ts"],
+      "@edificios/shared/domain": ["libs/shared/domain/src/index.ts"],
+      "@edificios/shared/infrastructure": [
+        "libs/shared/infrastructure/src/index.ts"
+      ],
+      "@edificios/work-orders": ["libs/work-orders/src/index.ts"],
+      "@edificios/work-orders/application": [
+        "libs/work-orders/application/src/index.ts"
+      ],
+      "@edificios/work-orders/domain": ["libs/work-orders/domain/src/index.ts"],
+      "@edificios/work-orders/infrastructure": [
+        "libs/work-orders/infrastructure/src/index.ts"
+      ]
+    }
+  },
+  "exclude": ["node_modules", "tmp"]
+}

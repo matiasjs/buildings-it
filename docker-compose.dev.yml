@@ -1,0 +1,34 @@
+version: '3.8'
+
+services:
+  # PostgreSQL Database
+  postgres:
+    image: postgres:15-alpine
+    container_name: edificios-postgres-dev
+    environment:
+      POSTGRES_DB: edificios
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_dev_data:/var/lib/postgresql/data
+    networks:
+      - edificios-dev-network
+
+  # Redis for caching (optional)
+  redis:
+    image: redis:7-alpine
+    container_name: edificios-redis-dev
+    ports:
+      - "6379:6379"
+    networks:
+      - edificios-dev-network
+
+volumes:
+  postgres_dev_data:
+    driver: local
+
+networks:
+  edificios-dev-network:
+    driver: bridge

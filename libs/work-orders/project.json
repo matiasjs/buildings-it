@@ -1,0 +1,18 @@
+{
+  "name": "work-orders",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "sourceRoot": "libs/work-orders/src",
+  "projectType": "library",
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/work-orders",
+        "main": "libs/work-orders/src/index.ts",
+        "tsConfig": "libs/work-orders/tsconfig.lib.json",
+        "assets": ["libs/work-orders/*.md"]
+      }
+    }
+  }
+}
